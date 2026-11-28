@@ -9,7 +9,7 @@ class DBConnection
 	            return DriverManager.getConnection(
 	                "jdbc:mysql://localhost:3306/parking_db",
 	                "root",
-	                "Prashw@1111"   // change this
+	                "your_password"   // change this
 	            );
 	        } catch (Exception e) {
 	            System.out.println("DB Connection Failed");
